@@ -1,0 +1,54 @@
+{
+    "name": "18wahajcalculator",
+    "version": "1.0.1",
+    "description": "a simple calculator with typescript , node.js , inqirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "18wahajcalculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquire": "^0.4.8",
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "18wahajcalculator@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-WR1UM5mAIp5GNNTweaHFrprkrZAVmC3A3MnlFhMpAYN9cf2tnwjGPATMdINkp0XHMfWkl8TkBprqFYvURwY6Hw==",
+        "shasum": "b272e81f1fa9390b7fded2dae78c89edbcc38823",
+        "tarball": "https://registry.npmjs.org/18wahajcalculator/-/18wahajcalculator-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14502,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDFz0Ufwrw/qBtREKFMluS5n1Qla9YpI+XCTBFFvbO/LAIhAOO6fKySxFhS4XIVQBTCO6joXdQG/0wIAWkfXUfqrl/R"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "18_wahajali",
+        "email": "wahaj0574@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "18_wahajali",
+            "email": "wahaj0574@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18wahajcalculator_1.0.1_1710934629825_0.043505648999005775"
+    },
+    "_hasShrinkwrap": false
+}

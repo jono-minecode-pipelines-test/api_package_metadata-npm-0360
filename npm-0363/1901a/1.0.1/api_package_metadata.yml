@@ -1,0 +1,50 @@
+{
+    "name": "1901a",
+    "version": "1.0.1",
+    "description": "\u8fd9\u91cc\u662f1901a\u73ed\u7684\u6d4b\u8bd5\u5305",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "it",
+        "ajax"
+    ],
+    "author": {
+        "name": "tx"
+    },
+    "license": "ISC",
+    "_id": "1901a@1.0.1",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "8.15.0",
+    "_npmUser": {
+        "name": "menggule",
+        "email": "2912243475@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-b3BGmQ5W8kYRA/hDW8N3/43oWpmZX/n4KlnFjz7s1K8z6UeXB6HiWIZR9xbRhW0VpG9aT5I64+ICfhqVGrhGFA==",
+        "shasum": "610f0be0a5b32e805281268e336008b37f33177b",
+        "tarball": "https://registry.npmjs.org/1901a/-/1901a-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 450,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdGxRkCRA9TVsSAnZWagAA94gP/15a8AX4+SPX7am3buVr\nubIhz6QKgnG5LCqbI+yjCXsbMfllUFVvYndFpuc17sOLbUi3en5/sj/TDoGo\nzBoIECp2yEHBl3OJH+c1gDE7RTfaPAUlIc8IrGKTxV7Gl2GVtLTEJMipZesS\nwpuS/i7RUaXzOBAVrqKZdSwEp7QKIR14r+8ATRYW9gCMxAUGgw+F6IuAIp/z\n9L+X8FDEeRKMGdfpRVfbIXCT8IC9bxXrUkW66J93xCsU6QvjeDY9i7O7ed8S\nNdBfQ6CtalUnj0ZB9TNotmLijQPZStC90i6CH39wPpYVXAo+IrMXFf3U1yXB\n/5OAMMMNQFEOUOqMGPvpHCfMBPLAaMVeJUMrplxQm28OW/dnmS4uU7tiVpBG\nwi/hdxeMh7lmOHT0AR9YD+2Tv6AGijzqfbDlCjJ+8vMtfpqFGEGwUyeKqaT8\n2/QDDaRc7j7E5uzYHaYwVkQWoX6OgFR+4Yz6s8a3lY2PhJB8FUaNstEJhBeK\nzsPdbp9GYyX1HpuhcCsXE27zITAxAl4nGvRqZJqV5zV5zTIXwvhVvtJn47LP\nSsb7Cu/3p3Lkrkpuh9gWodxqqxUAgH3YdCP+XMkRyGsyWCUZ8AA430dXImA8\nlvIy5leHGsna/uJQN0DXY9gzf7HQB5zc35evJ/W2yDysSUj2SsQLKa70K0sy\nj7yS\r\n=+vNg\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD6TSxb25fYIKwSN3Gi3vJfaNJUA3cYFBg2oXoSZ30FZAIhAOVBQxhrvhn0uVK7PEGwNP2qArAcKg5ir80Yhs+Rve2Y"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "menggule",
+            "email": "2912243475@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1901a_1.0.1_1562055779882_0.5031063951664196"
+    },
+    "_hasShrinkwrap": false
+}

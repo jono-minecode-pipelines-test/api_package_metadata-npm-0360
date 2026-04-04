@@ -1,0 +1,50 @@
+{
+    "name": "1903_scj",
+    "version": "1.0.0",
+    "description": "",
+    "main": "client.js",
+    "dependencies": {
+        "express": "^4.17.1",
+        "ws": "^7.0.1"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1903_scj@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "10.15.3",
+    "_npmUser": {
+        "name": "npc_energy",
+        "email": "2395991943@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-AjVCxZuOSNWDPXFxJQtpzktlmAH9zzkq15C/JjspOBG8g2kntpZPEZG3NfBrWnqptEHWykwLdJy6eBNilWQV1w==",
+        "shasum": "01b9f29f2f16f1a0c11566a30959c7dad6568a6e",
+        "tarball": "https://registry.npmjs.org/1903_scj/-/1903_scj-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 3848,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdCO5uCRA9TVsSAnZWagAAiGAP/i7vzmiTnYoDQGA3UaDj\nLPq4BYAMbpdeJ7XqNEAp0vs/ImMYTZMZM1E4BkBOQ6/hd0k5hk2e1eezQqsL\npPB9XEnYr91xlh5eoLf+bCYJgsWmOFBA1x0y39iM1CFrZqoi1VCZDjoGACvf\n4eQPKhJa+f73UMkNRh4YIcPIA2DOf6Ofrpi5wGFKa27gXzpj3lVljYYllIlx\npwSz2IqWr++B4r73lRIIgEBH3ZyWvHqoYafgyHI43q4tRfgLGxgEieXhcqfY\n7Vd7E1u5UdRnAihvtfKKQDCBzge6H6BA1JtGsmDxWGXS88dhFn+xktIYX51p\n6CGtbe6j3QRITdfNNgk4p1KWvp+vRqFpX2rcax79UYV86nugkHMcI3OyzZ57\n/TeI0mO9+ZuKQrJIagqgSEJ+p3zQgHUWqS5ClvyETiHa9d5t700jsGm+lvHl\nazEUbpDxBmZnKGaGmErZnvD6cNCkvngJydrOeckPqxCTM/pQUSTtQkBth7Qk\no5CNCNuZiZ6VVyz1QFCHsLeXxxHZmIIe2LnFFBneonQbyM7ow05DF+89H0QY\noFiTIyBniBXITPF7RosMlvgDFk2TI4/NSZRnDgmFAdtT9NVY+7xoMhfpdzgp\nLTWTkBmiNRfdF7yChx0jLcynxgDiPYvYJJOYCvHOeaSQZ5+3pjv9+iDXmoAJ\n6kkt\r\n=N5dI\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCjgZ/u/FumqOhl1JCVogausUX/CXHSaMUO/oDqQQmZIAIhALqpu4g/z9BhKFSVW6ZUv4hO3kXoVPjV6ihr5suhtSyr"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "npc_energy",
+            "email": "2395991943@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1903_scj_1.0.0_1560866413615_0.464022619119147"
+    },
+    "_hasShrinkwrap": false
+}
