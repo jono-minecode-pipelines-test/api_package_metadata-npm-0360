@@ -1,0 +1,48 @@
+{
+    "name": "1805-cheng",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "chenglala-a": "index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1805-cheng@1.0.1",
+    "_nodeVersion": "12.16.2",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-BFYoqizgAXtOwPFp0HPPDDJSoAQIg+M+puA0HcNAxU0ecYV0GFXr3qxm1eyS2RqzAroRUjButA7N0Q/rfzIDIg==",
+        "shasum": "d8721b8372c9f64f23d726ffbb9aad8320f6b47e",
+        "tarball": "https://registry.npmjs.org/1805-cheng/-/1805-cheng-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 910,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfqy/sCRA9TVsSAnZWagAArFIP/Rd1/pwe5F6XQp0T9/SN\n0f28A2XL5rZNyG1VYC8uQvn74ABCXeCedjgqMV2du5pcSru1QJbn6ub6kDV8\nZoRfCvJ5FTkd92sjOdEayC2D3ngcYIxoEwHCXfnEhkw8Vl6y83xri+TZoNt/\nYtkQcW9hWwcWr5yjQc83S5ZGTMmdIb483dQvU75qc5xnhiDMa9QF3OeYfFuF\ndpX416tGOuC6BpGUPfkH0//lEXK3fjVgNi+PUZyAQJyTbLH/6Kps+pz5Vcpx\nOhiVCgapTm/7ELck2EQsOFrTTVkgP2N/oY/A1zlz64x9KDhmZA5RY7yEYHIU\nhAVSBCgP1tKyw66cL23HVDYnk3lLPBpF5hyFIbf/p7My32NmiZa2sRSBofYg\nalz95FBkd8nHGs+vFdMguD7vMG9DUh29Q70e3UmpPJo2LfUVqxc11UpuJUkb\na5S5jxg7xVZ6m2BbvsFpregAJOoc8gJse0Eix3SfETCv0Q3JFVbT2uJL2V2A\ndqy4LTfX71dDk6snnSbhNPAsEuUx36N+bjY4QOpH199FV+LlFn3BxjqHtoqP\n6JoLx41KkO4dfGQcfchCOzs1o8aytBd0cft+nNNexsCbxiUwkKeKaucp2Hfr\n3UXCyKfAx1rBrWvXl7IvxUcSMA0QlIlVVzxMVIyRg9KfqesRGISPatbbfn3c\nQBnn\r\n=+Wbw\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDliZW2KcG3VQvLrp6aCtCff1MpSod3K9MIx4o+VeD79wIgGsWPID4iTr5ESK02njN167SBjzgDGYzFjU8RS4/mTG8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ayuayuayuayuayuayu..........",
+        "email": "1852455701@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ayuayuayuayuayuayu..........",
+            "email": "1852455701@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1805-cheng_1.0.1_1605054444348_0.807156517748701"
+    },
+    "_hasShrinkwrap": false
+}

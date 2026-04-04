@@ -1,0 +1,47 @@
+{
+    "name": "15guestarraychange",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^20.11.20"
+    },
+    "_id": "15guestarraychange@1.0.0",
+    "gitHead": "2361f92c314ed8f4c67403adcf4cae9e4e263b4d",
+    "_nodeVersion": "21.6.1",
+    "_npmVersion": "10.4.0",
+    "dist": {
+        "integrity": "sha512-AXt2XkL7xMdE+L4KTGYLJgchN9nxiRLEgzZrOmRQVzpEuj8xEvCqVdfSHgZDc5hGCY/rUG8jkWLkVwJA47k4qg==",
+        "shasum": "73974eac4d858e25c5107c31d2f4bd5a190d8b43",
+        "tarball": "https://registry.npmjs.org/15guestarraychange/-/15guestarraychange-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14533,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCID8wtuQASCck1te7AKcplycAL2zg5SlFsHYGAA8KYjSsAiAHviBcKNug5URRdW3sGZaK06Mdl8fc6Cl0uL4xfKWF0w=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hajikhan110",
+        "email": "hajikhan110@yahoo.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hajikhan110",
+            "email": "hajikhan110@yahoo.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/15guestarraychange_1.0.0_1708945130240_0.1716715192920617"
+    },
+    "_hasShrinkwrap": false
+}

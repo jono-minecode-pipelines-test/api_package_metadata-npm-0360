@@ -1,0 +1,55 @@
+{
+    "name": "1802-simple-cli-calculator",
+    "version": "1.0.0",
+    "description": "A simple calculator with typescript, node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1802-simple-cli-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Erum"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1802-simple-cli-calculator@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-/kVlXTnkebLauKcwXCwYJibuoOFcwOcYNMhSODWof8KxbzHSqHEOKaKa/6cxXRZwuWaKzK0fjhSdKNeEmdi7yQ==",
+        "shasum": "0303edef454acb13a36681594649cdbcc6e29e38",
+        "tarball": "https://registry.npmjs.org/1802-simple-cli-calculator/-/1802-simple-cli-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14751,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAi5qwLuji6oBSrcJg48O1sJUzQRtP0IhOdYVza1txD1AiA7b+yFw2Waxc9O5W4p4wgTR2uchTp/qLWR7mMvJQnEfg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "erum_naz",
+        "email": "tawassuljunaid1988@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "erum_naz",
+            "email": "tawassuljunaid1988@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1802-simple-cli-calculator_1.0.0_1711868302851_0.858700537308726"
+    },
+    "_hasShrinkwrap": false
+}
