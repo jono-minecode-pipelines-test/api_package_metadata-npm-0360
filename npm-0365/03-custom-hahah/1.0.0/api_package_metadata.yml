@@ -1,0 +1,47 @@
+{
+    "name": "03-custom-hahah",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom-hahah@1.0.0",
+    "_nodeVersion": "14.15.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-0+Rla6dN2qj+Q4bgx2Xk7qnPRUARZcr3HeU/xq+V5nRimjJ03zDxDpI9FI+lK1Qr0EN5cU5sydGzsXeuf3Bq9w==",
+        "shasum": "57aec2218e4031c95dde4687e60985eaee058d6a",
+        "tarball": "https://registry.npmjs.org/03-custom-hahah/-/03-custom-hahah-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 388,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgwZx3CRA9TVsSAnZWagAAJDQQAJ3UwpyD01sbp+l728tx\n3o5wUtPiD3KhJlrGt24Zvm5sxZQnSPVGZgHVAUzz+HpTi3Mv6eTZYlhHsGZk\nfVi+DhkfxfnqU48SDgwztMGfCjwGbOErS1rkYOCFRFrk9ywDNO8iNwxZKz4e\nalwIzGQZBJ01kfQzcyqHH+CZCAOpkWC+IShcojaGC8PyjNco9rcKrrSqHgEq\nV/H7O+CLu94DLzO7wezjWHioMNckiBzjJNt3OnQ7nEBqlvamDrWnZyiWs7V8\njrOu0x8m2bGJf0U1G1EId6wt4rTxXCsZnCJFlmHKXnZJsfst67Bpx94XhxYj\najxVDmwF1K4D2lz7ElbS6epkLrQJ9Li85tcabuRG/Zu4UxaA+lwx8qHDypWF\nzFmRHC68QgWg9VIFjPMCAX5/xFyt8CE9WuC8JfJSa/my+Q7RCF+fSGDa8rMw\nPH0B+2dCuJxAKfvoXkvmkxTT5rkH0W9IgVRKqdErAirlIQwuJiOpzH08acbj\nCNG6TLUILiFlO+tAzI99wbXPCNnh9NRIQ7fKOnByjozvajh2Z655pIKDBDBh\nPIxKRM+XeEHtKa0l7B1t22FCSOIi/c+ugM3qsMMZBWdLY2FP5wMS61rZ+3+S\nVGXncIXTP9Zzqq3VIBusoHyxJ2sI9wDmPWCunuv9mALUxbHdlmpJZBdM5251\nYCWk\r\n=KdMj\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD3wz2Tb9w9gyBcGj10cB/AJekcfS0HbsBVq5RsbswQZwIhAOM3fAUjdthbXb9CxuiKKuRdIav4/DRyh5g3DcPmKkFM"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "leviacke",
+        "email": "zhenqigao1@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "leviacke",
+            "email": "zhenqigao1@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom-hahah_1.0.0_1623301239028_0.7715085621968802"
+    },
+    "_hasShrinkwrap": false
+}

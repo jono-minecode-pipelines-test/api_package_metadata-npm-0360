@@ -1,0 +1,44 @@
+{
+    "name": "04egypt-orgchart",
+    "version": "1.0.0",
+    "description": "<p align=\"center\">   <a href=\"https://spiritree.github.io/vue-orgchart\">     <img src=\"/assets/vue-orgchart.jpg\" alt=\"vue-orgchart logo\">   </a> </p>",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "04egypt-orgchart@1.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "8.15.1",
+    "_npmUser": {
+        "name": "mohumedsalah",
+        "email": "mohumed.s.omar@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-lDMAYiOyM5KcmU9vLTlToIWM4S6HcMgf7V4FsG86c6pCSwfH+L4LVY9SARfHJOnV4v6YzKhZoec0pT2qdavnuQ==",
+        "shasum": "97e918b3098daf34ab9deb73a99b1162acc38eac",
+        "tarball": "https://registry.npmjs.org/04egypt-orgchart/-/04egypt-orgchart-1.0.0.tgz",
+        "fileCount": 44,
+        "unpackedSize": 758239,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcf/G7CRA9TVsSAnZWagAA2ggP/1Ulg7/0RkQcyR8SGqWo\nTHIAkP09JddYNjCdZg0Kb/ZrdRelDwIgSL4Yct4r5m00rPU7BkVrMaSXx6Io\nOjE3KPD8YFGhRtrgqT7zs9NWrUCrFowJniOU/p1idD4tNViy3A8swXwE6aoB\nrIwl07teeAvdNz4D3rmvoIe8fb+IZu0GF84617dzgNqcduXMFpy/Z4fHkSb/\nkOUGf47hfnUEFjQIrK1bhOa02TZktyQ+ZbiqPz9JGM5gfOV3MGRb6ZBOIcol\now52Mfp8huyDEifeG+4zvfG4xTusuv44+s9q/9btGEus5Zs9VCTv5+jxIpce\nt/fTs2++t+nzUphdWJyLYu3yE8TWzR+qMI87QL5C9uVifp+B2OHcUY0sQKVL\nKvcT+ZodnZpDsAkimpzbsb6MRPzYYvhyE6x52+3pupoKRLVigr64zUUuEZ2l\nUM6LNBZ9cdaOjGFGe1YvbZ7o+wny/Cry+Xu4S1SSsurM5rdYPYISgMMpZMXU\nqfHuEYHgN9eSreSMK/2egewcf+dLep8V3lcjouA2UtTn9zOHah+PaGbIampD\nHVvKEEwhZBmebXnLXjMkZ7u2O07t7E0qqXVgBo9CWXzsfv6IgT4IPmTabQBW\nidwXPXQ4l2T2cDXfWZOwPELhGzW08ETnizHK+7Xh8BjjxOjdmDaKU0i1hzZT\njlD8\r\n=ixaE\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB0Uw8MtWRbwoJnYfn15K/HLPL7dWPKch8aIYUBOl016AiAvqFbUKlFkcao0HiPFVN1+03u+q/BuYtuRB/ElBilz+g=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "mohumedsalah",
+            "email": "mohumed.s.omar@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04egypt-orgchart_1.0.0_1551888826843_0.8111955850010792"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "07_anosha_adventuregame",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "07_anosha_adventuregame": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "anosha"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.3.2"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "07_anosha_adventuregame@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-By1m+w0EG85U3RbB22SGf5K4OowhHVdSUSG5uMFjrIn8gHuERj5DFDMvdecyMhDoaFkQECNlxRAaPG9atXTizw==",
+        "shasum": "c5d9e031ae6b934919ebb39c9305b6a6acad5c8c",
+        "tarball": "https://registry.npmjs.org/07_anosha_adventuregame/-/07_anosha_adventuregame-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 18058,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIESg5kujccksUMPFpWwctP5o9soTUxBRYfhO2Yb/1EquAiEAyYg5VvPgO6vr9CJbWKlHnJxPDy+Cy/aMHljIw4Rdc4I="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "anosha",
+        "email": "anoshasyed18@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "anosha",
+            "email": "anoshasyed18@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07_anosha_adventuregame_1.0.0_1720731249307_0.28482924336483273"
+    },
+    "_hasShrinkwrap": false
+}

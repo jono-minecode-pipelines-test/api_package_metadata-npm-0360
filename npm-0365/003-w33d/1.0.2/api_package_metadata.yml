@@ -1,0 +1,48 @@
+{
+    "name": "003-w33d",
+    "version": "1.0.2",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "lodash": "^4.17.20"
+    },
+    "_id": "003-w33d@1.0.2",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.11",
+    "dist": {
+        "integrity": "sha512-LU3cGh+C7Vy/NNIbyMoFBtaI9Uk42dpPBpCYiX1ucWTkjPBWTi//4ZoGh49J2G3cPhbAG3Xnoq6MWBGoHnE/6A==",
+        "shasum": "21a138f575414c2c1f406220eba185ed2820be79",
+        "tarball": "https://registry.npmjs.org/003-w33d/-/003-w33d-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 825,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhudNgCRA9TVsSAnZWagAAsLcP/3HKvUoTqjRMW9hgLJLh\nByCsy3wNBTp35mwN1ueI8GnejNK4rXrUM3R5RTmcPofx9nEew/ViEUu+/1mh\nmkKMVppRPAuUeGxd4AcxSp8cDcZV8+kuQauaacGoCUVpLILwxfbRg+sQVLZk\ne1+yr95QgCT5mWzNPKeyM8djXDdUQtOLdJNKM3dPTEKz114CciKtcFtW7JxE\nQZBWRkK5dSn3xrWDIab52ucqQIiTGZ4KWG9+tlTTv5J0s+DDaQmlAd3lqlTC\n/Q1tnylW4/amI+VF6CD/jPPY6igRS5USqOG9MQlDO/GT6lvFM7VGGutdqJI2\nsdbE8qvQWUQ17FH/tVuCik0kGpNBkDg1IlxuWVBBV7YY6ym65+G3ccMkQ0Dp\nRoBNixrlXmmETBooDHMjOJjjWIDqI3BoeHkXhM07zmK9x1vPUHVGK77gPZRm\nzgKpOpmnN/n7JxFQt/riSB5MD26UfXbnQosZZmTCgPEy79ytpbNuCoU/tH1e\nYriPgFN45aJPKr3f1MbNYrtxzmznqjunJFwxypKW5F2RoeeF9BqIW5hhAZwi\nM1SsiL9UBBDbQaG3d7GjU96HVuMYlEod9YPgY9Ylxy1Pe918jR9arLSvgwrr\ncuHuvytH6TA73PtDJ7XeqWGcFMiE3biBofMiXlUB+B8tqK5JpiZN2QI1TIRy\nXsOd\r\n=vQHN\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBUtduGw90d6ZdQjKrbdsjTFLVoNWS4wgP9g2v/x/KdGAiAp3XdKWGxWmW9mWQnXKawMcqLvu1WYaD49Mol9zIyxgg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "baidu399",
+        "email": "baidu399@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "baidu399",
+            "email": "baidu399@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/003-w33d_1.0.2_1635053019496_0.82894667811626"
+    },
+    "_hasShrinkwrap": false
+}

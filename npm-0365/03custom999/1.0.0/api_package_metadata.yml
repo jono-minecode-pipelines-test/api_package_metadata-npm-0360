@@ -1,0 +1,48 @@
+{
+    "name": "03custom999",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03custom999@1.0.0",
+    "_nodeVersion": "12.18.4",
+    "_npmVersion": "6.14.6",
+    "dist": {
+        "integrity": "sha512-TB1yVgI1a2FjnxXMtKtnKO2F8z/bvjO/TiKZKVjJ1OXLFpQISFgTdngwxfyDI95iq2yrtb1GJ+HnSV2MYv78AA==",
+        "shasum": "ce342a8f83a865a3de163cce9f04219d014903ca",
+        "tarball": "https://registry.npmjs.org/03custom999/-/03custom999-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 404,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFsHyrNjAtdXGsfPQGq7P2o/fxfGHnCju/Q1n2JtDEAhAiBokG1i1C8xi50xmJUknB/DttBHFfE+KL6Zu4V3D6FHsA=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJivBLcACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrBsxAAhrZ7y8Eq8V5vSDJiXOdlczfihWqDKgPAe6+YEmaKLkgbHYcp\r\noiGR/IaJ/zqjbPSUyHVjtdFnnRxtCQXz1zxqh1CqiRE9L0Fuhz9DT9/xWk3A\r\noJjrFOpkOlhO75BaUtCc6s0m0M0/lWbHQ6oDtINHtfLYDWjsJfOx8Holn2iO\r\nwyEwQborw7Av15zg9ldbOqgGVdJOWQamijVxd8SIbYbmQlcjPlrJ/6XYiHtn\r\nzE0YSBy+CwXvm0LBztTFeD7ZhKuvNvld9nj2Y6MZNyRg64sRrWns7JdK0jaO\r\ne7PpM5ASJPK05kmQaODG8//05/wdk7WtEzBRMC7k3TXNvWlca+Fl7Op2ds12\r\nA/ivBlapsxqQycsp4e6u57z93vhfUk6DOUopwoH8rbt2g1EKaFFmTTd/xkk7\r\nf3a71KXCFj5AsfrIcgRMfpAH3upd+dbAwQNcJGUg3j6PcLZJ3jEClbPNiO7K\r\nc92L/JlLbFJU3CVkA7TH1ea6S3IVOI1vFe4LtLE+oxZ1NRH/x6d7wU9009Bf\r\nMDCJO3zeUcuJOjcTs8o7QBF/NMjxraz9N4Ca9ye5QN9kPkjH+iDyuISICLJt\r\nPfmVY+GOlBZLI8Gb02P9+JWvji1gXdYfWLdGnXA42l6pngwp63O3j5WAce2G\r\nQZXxMS1rwkGoOayPfy0W27Hs5mVC/W1D7pA=\r\n=HhFP\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "hpj2002",
+        "email": "hpj2002@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hpj2002",
+            "email": "hpj2002@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03custom999_1.0.0_1656492764073_0.5523749261462714"
+    },
+    "_hasShrinkwrap": false
+}

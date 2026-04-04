@@ -1,0 +1,45 @@
+{
+    "name": "01zcq7",
+    "version": "2.2.0",
+    "description": "01zcq7",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jamesevans45or"
+    },
+    "license": "ISC",
+    "_id": "01zcq7@2.2.0",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-E9cT2sj6bBPJNza2vUmeW00rM2HZ8DKOxT5jgtigK5/SV4k7xMtOb02ySmcFPwJR/NC1QiK/c4t+mYRjjL54eQ==",
+        "shasum": "d4aa70e2dd05b9218a9cbd0fce977c5fc3ed57c1",
+        "tarball": "https://registry.npmjs.org/01zcq7/-/01zcq7-2.2.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 816,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDWKFoFSxEXFp7o5n/fqVGgOhO1Aq0SycF957oOlalRawIgPKHxVI1+ODAgXOJYTVi1qwd+DQzkK4UeoQv4AzqNv14="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jamesevans45or",
+        "email": "jamesevans45or@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jamesevans45or",
+            "email": "jamesevans45or@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01zcq7_2.2.0_1683321766223_0.08741722403957031"
+    },
+    "_hasShrinkwrap": false
+}

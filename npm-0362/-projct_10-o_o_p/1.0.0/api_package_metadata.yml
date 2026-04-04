@@ -1,0 +1,55 @@
+{
+    "name": "-projct_10-o_o_p",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-projct_10-o_o_p": "module"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.12"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "_id": "-projct_10-o_o_p@1.0.0",
+    "gitHead": "26c828644c03bf4c1690f713c2f86a4b9aa6ce46",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-oTcONIHLah4PBy1whOc4yYwFa2RlLwPx9TmTYn934oviEn1HGItmpAJSrLfsv1tUJrlM7ekH8ozqd2u8fIgQSA==",
+        "shasum": "3a6bfd9840ccdbf6c1c3d2b23bdb7434d81bad74",
+        "tarball": "https://registry.npmjs.org/-projct_10-o_o_p/-/-projct_10-o_o_p-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17715,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDvRq58T/Q59U/hikNZ9bgtgvpNqzNj4IxoSMpJssCLAQIgdN1A+w5jGMIEtoWwD9uYFm0Bp44V82qhkhdr0QR31fU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "khokhar.bachal",
+        "email": "bachal.khokhar@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "khokhar.bachal",
+            "email": "bachal.khokhar@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-projct_10-o_o_p_1.0.0_1716581316086_0.046646945756575686"
+    },
+    "_hasShrinkwrap": false
+}

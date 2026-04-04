@@ -1,0 +1,86 @@
+{
+    "name": "07-lieto-router",
+    "version": "0.0.2",
+    "_id": "07-lieto-router@0.0.2",
+    "maintainers": [
+        {
+            "name": "lietodev",
+            "email": "julisalgado71@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "79b555d0af66c09b65a9e9a844aca115e4f6d85a",
+        "tarball": "https://registry.npmjs.org/07-lieto-router/-/07-lieto-router-0.0.2.tgz",
+        "fileCount": 7,
+        "integrity": "sha512-UlZpLeh3Ps1Nrn2DLBeCV5KkYNpQWdPsb6DsNNGz/EVXt+QUmIgxRhUCF+LPsW2bvrC4aPb0ctVdGrU1Fk8bOA==",
+        "signatures": [
+            {
+                "sig": "MEUCIH9vxhemiQ9B2azy40VBd6ABZSlfmATqtB6pPFLOmUcnAiEAioxHW+Ev17Zsqju1a6iziFXOByaIL03il2f+5qMYDrI=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 5510
+    },
+    "main": "lib/index.js",
+    "type": "module",
+    "module": "lib/index.js",
+    "exports": {
+        ".": {
+            "import": "./lib/index.js",
+            "require": "./lib/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "gitHead": "f2d64d45a7f8e07247db8d4503bf62330b26e114",
+    "scripts": {
+        "dev": "vite",
+        "lint": "eslint .",
+        "test": "vitest",
+        "build": "vite build",
+        "prepare": "swc src/*.jsx -d lib && rm lib/src/App.js lib/src/main.js lib/src/Router.test.js && cp src/*js lib/src",
+        "preview": "vite preview",
+        "test:ui": "vitest --ui"
+    },
+    "_npmUser": {
+        "name": "lietodev",
+        "actor": {
+            "name": "lietodev",
+            "type": "user",
+            "email": "julisalgado71@gmail.com"
+        },
+        "email": "julisalgado71@gmail.com"
+    },
+    "_npmVersion": "10.9.2",
+    "description": "- [x] Instalar el linter - [x] Crear una forma de hacer MPAs (Multiple Page Application) - [x] Crea una forma de hacer SPAs (Single Page Applications) - [x] Poder navegar entre p\u00e1ginas con el bot\u00f3n de atr\u00e1s - [x] Crear componente Link para hacerlo declara",
+    "directories": {},
+    "_nodeVersion": "22.15.1",
+    "dependencies": {
+        "path-to-regexp": "8.2.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "vite": "6.3.5",
+        "eslint": "9.25.0",
+        "vitest": "3.2.1",
+        "globals": "16.0.0",
+        "@swc/cli": "0.7.7",
+        "@swc/core": "1.12.5",
+        "happy-dom": "17.6.3",
+        "@eslint/js": "9.25.0",
+        "@vitest/ui": "3.2.1",
+        "@types/react": "19.1.2",
+        "@types/react-dom": "19.1.2",
+        "@testing-library/react": "16.3.0",
+        "@vitejs/plugin-react-swc": "3.9.0",
+        "eslint-plugin-react-hooks": "5.2.0",
+        "eslint-plugin-react-refresh": "0.4.19"
+    },
+    "peerDependencies": {
+        "react": "19.1.0",
+        "react-dom": "19.1.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/07-lieto-router_0.0.2_1750698194843_0.7554467402365075",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

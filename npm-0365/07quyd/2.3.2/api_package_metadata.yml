@@ -1,0 +1,45 @@
+{
+    "name": "07quyd",
+    "version": "2.3.2",
+    "description": "07quyd",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "michaelking51s8"
+    },
+    "license": "ISC",
+    "_id": "07quyd@2.3.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-pFolmYi55rsbf38foYo1EWaXJ2OKH4xBcsuJvvLZJly6CvZr4el1kBBpgU/xbdXy5KJZeWJBg21OChUTiEuKxA==",
+        "shasum": "8ce9e190f7a8f67a92d8a9491ea496c6ff648eec",
+        "tarball": "https://registry.npmjs.org/07quyd/-/07quyd-2.3.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 797,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHN3Hesp/Lt/GkvZikZjQyL2ujXga1fJvHbuYPUW3ulYAiBAJrEdmKjmfm/LPMDscDoIlB6cYLbNdtwy1a/jFSMFSg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "michaelking51s8",
+        "email": "michaelking51s8@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "michaelking51s8",
+            "email": "michaelking51s8@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07quyd_2.3.2_1683311532846_0.30091737814417985"
+    },
+    "_hasShrinkwrap": false
+}

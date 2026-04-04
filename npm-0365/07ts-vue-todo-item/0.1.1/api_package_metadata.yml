@@ -1,0 +1,69 @@
+{
+    "name": "07ts-vue-todo-item",
+    "version": "0.1.1",
+    "private": false,
+    "scripts": {
+        "serve": "vue-cli-service serve",
+        "build": "vue-cli-service build",
+        "dist": "vue-cli-service build --target lib --name 07ts-vue-todo-item ./src/components/TodoItem.tsx",
+        "lint": "vue-cli-service lint"
+    },
+    "dependencies": {
+        "ant-design-vue": "^1.7.4",
+        "core-js": "^3.6.5",
+        "vue": "^2.6.11",
+        "vue-class-component": "^7.2.3",
+        "vue-property-decorator": "^9.1.2"
+    },
+    "devDependencies": {
+        "@vue/cli-plugin-babel": "~4.5.0",
+        "@vue/cli-plugin-typescript": "~4.5.0",
+        "@vue/cli-service": "~4.5.0",
+        "less": "^3.0.4",
+        "less-loader": "^5.0.0",
+        "typescript": "~4.1.5",
+        "vue-template-compiler": "^2.6.11"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead"
+    ],
+    "typings": "./types/ts-vue-todo-item.d.ts",
+    "main": "./dist/07ts-vue-todo-item.umd.min.js",
+    "gitHead": "7ecaef2d851e5cb529c4c8a38a593a51f941d695",
+    "description": "## Project setup ``` npm install ```",
+    "_id": "07ts-vue-todo-item@0.1.1",
+    "_nodeVersion": "12.18.3",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-nuENK0O79c5rrhxapuwNrs4N2vpooPUGsSbCBD1+ENTIUsviXVBp+ebKXmDNDNc7mR7ye8dGg5ulvi6KzaBF5g==",
+        "shasum": "c5a8e87c36ea13d313d3d3157276fe8ed83ddc9e",
+        "tarball": "https://registry.npmjs.org/07ts-vue-todo-item/-/07ts-vue-todo-item-0.1.1.tgz",
+        "fileCount": 22,
+        "unpackedSize": 900031,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJghTN2CRA9TVsSAnZWagAAWY8P/j9CAxYAW1srcrnN64BU\nmMMIMWV23iexQg3lNdWcWj703qBpmaQ+xRNq6PQeqQnFXnQan07IxWALyQ0a\ntMEg6xBHgUQsqmHB0pHVB5X5tQdnpu4787sgoO4sn2R16Juq1JFss3ghsXRT\njS5Hw+umfByTLp8tAEl12kk9zF9cx9FyIND3HYmk7qSj7bfOS6X59a1g/I8t\nIz3cr6JaVe6+wnaoYgAkmSB6X9gTpap+P05iQDHQY/3Brgs+204VO6fgh2CC\nJmaaaluz+X6m+yn+1qP3uByerQitFOZZcAjE/UVi6CcDo1spIyAe4za9rYAo\noq6STvyCPmwNOJnNB7P9wIu82WOzRep9ai+zVdSuogShEiS1dB8T7Chg5MeK\ngZFuNxOt3agXRTZ+CW1wEimloHBF2Dl5Ts/LagXF8Wif+WrCdundIqfwVlzN\nGdXDR/GSEmQO3trSTp0/eoNU0BRbyN9TPbcBnsAQz4BE1UMPoRYMUj7yDnE2\nhetT2+44XM3HquEw6bt104G0x/MFJqct9+cgkYl/VPf7qfffA/wC/CaScHzZ\nryep23uzeUJyH5yIY3RrRSY1sMytNtQLyN9aCBhmSt+MLqLDfzBz551CE7Rg\nnsWZMlY6x91QYP1MhAcLFYYNoHyfOf7padokq8BuaEoFAuycLFVrJi0JcT+j\nQXMP\r\n=lzi8\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDjyGZPlPU105Pd/6SSFLvmEqiOrx6BjySu6RQTLcxF0AiEAwWUV4HSrHQ8FW/p9OIFpa0FqWITGhAQOksN+/8sXD4g="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "z116123123x",
+        "email": "z116123123x@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "z116123123x",
+            "email": "z116123123x@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07ts-vue-todo-item_0.1.1_1619342198467_0.16721786055665966"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,48 @@
+{
+    "name": "03custom999",
+    "version": "1.0.1",
+    "description": "\u8865\u4e01\u7248\u672c\u53d1\u5e03\u4e86",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03custom999@1.0.1",
+    "_nodeVersion": "12.18.4",
+    "_npmVersion": "6.14.6",
+    "dist": {
+        "integrity": "sha512-klwKXup+dgFwlE+K0cXQ18G5wCsk7v3DXZh+KcBY/GO2A2XK+jFZQ9ROFtDtU6C1Fy4qwQtycAFI4ZKH6cN+bQ==",
+        "shasum": "cdf58ea3c489152ff17c3cfad16a4b2b7f69d1c1",
+        "tarball": "https://registry.npmjs.org/03custom999/-/03custom999-1.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 425,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGZd73pVSJw8ej11gAX4mg5FH7UnUXlQUihVQNFI5LE5AiEAi0+69LdCW6C65cLqXHpxbxjXhTTPMoo2rsDlwX3yKCc="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJivBXCACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoKig/8CblVxWMxHZiHSwVfR582JrN6nkQeQ5bWj2SLer1EILx65WoY\r\nUDsOY03bJTDOIHeozm0Ne6OHD9UTehcAFyWxwWL7psRfG4McVfTFV3NcC5JA\r\nRSYYjPfcveUN8r4qEye1L4iN6YzgOe0nxaisrODJw/eosTpRErpZ2HnqO9Zk\r\n7YXbeLaRXNPlmmElJS8ByYG/y1/wHh+qDCniFs846rWNWrxw5cDLjk/1IX+A\r\nNJNuJigQa6XklVYDEjjrBiVXs1Yg6sNq9fVhw1I7V8/+raXKiEkrpmbHyLf4\r\nmj9OCxK8KTqTA+SO2whOSejdixIJCiCK8/7ZBdMUTNqf2xX4fQ2vZwxfH/+y\r\n4paDDFRj12cQYoyfK+hWbWsnrR+ze+SeO8Rexyqe2jQynWjmMSXaXVDKGAJk\r\ns6LFAUXZJQ6LNI2zfr599VVlB8zt1gNduN4wo6FOoAdEUA8DnVOIE1PV4hW2\r\nPgXqT/GBKobbR3gIQO2J1Z7t/QqW7jmUJxRXkvv2SV3VOqyCEJ4b/CRws5Jh\r\nIwZT6LKehrXpOAeh9YOX4vizY4e8ViWjaQOEUN2e3QJrlvwaKuk6wudY9YWQ\r\n9lQWNqqeKJcR+RBQxODst7joVS2+p1IYkdhzaeLQOtfU7BJWcI7i+O04vGx1\r\nSgwdJy79t6jvitS39LLTF5ZOjQZMcmR/oH4=\r\n=8G47\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "hpj2002",
+        "email": "hpj2002@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hpj2002",
+            "email": "hpj2002@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03custom999_1.0.1_1656493505940_0.8603842701845827"
+    },
+    "_hasShrinkwrap": false
+}

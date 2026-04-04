@@ -1,0 +1,61 @@
+{
+    "name": "01_numguessing",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "01_numguessing": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/node": "^20.11.10",
+        "boxen": "^7.1.1",
+        "chalk-animation": "^2.0.3",
+        "clear": "^0.1.0",
+        "g": "^2.0.1",
+        "inquirer": "^9.2.13"
+    },
+    "devDependencies": {
+        "@types/chalk-animation": "^1.6.3",
+        "@types/clear": "^0.1.4",
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "01_numguessing@1.0.0",
+    "gitHead": "00e1d1fc76880451ffc967ad97b5493e33c82b63",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-gFrUmoZL7ciGZ06fAXNOCCDWzO5oANwhzfZ1IC0RdNv2NJp00Ey05h/c6trMRz/SL5dU7z6tKUEZzLIOROz6rw==",
+        "shasum": "0d7f3ea7d1d19b5154f907fe1a8ca757b2903a23",
+        "tarball": "https://registry.npmjs.org/01_numguessing/-/01_numguessing-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 22826,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDtLcdUfptkFC1Ap7SF8ZxVUtgDbOKWaHIzUEDPafKM7wIgWTfFUXqsNJINWVBPHViOpEkchcd5geQAqKy32DOV5ic="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "iqrazainab",
+        "email": "iqra.learning23@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "iqrazainab",
+            "email": "iqra.learning23@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_numguessing_1.0.0_1706616007752_0.5752909225739646"
+    },
+    "_hasShrinkwrap": false
+}

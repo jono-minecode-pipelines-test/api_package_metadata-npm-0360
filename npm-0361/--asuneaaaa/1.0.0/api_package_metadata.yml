@@ -1,0 +1,46 @@
+{
+    "name": "--asuneaaaa",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "dimasnegro": "^4.2.2",
+        "wojakun": "^1.1.4"
+    },
+    "_id": "--asuneaaaa@1.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-Dyk/2ME5TlMQGLONOe2o+pzl2mBIeloVSUKejMveU0WQU32+1dQPZkH1A6gDvQkI0NizQSXiQi0j7erIxmNKdg==",
+        "shasum": "3b035b7b78cd170547e21b1b4ea346066dbba413",
+        "tarball": "https://registry.npmjs.org/--asuneaaaa/-/--asuneaaaa-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 284,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDUasVkS6WapPaUx35JB5ttW+Uv1Cou6UvK9uk1tISMSAiEAkV6Xuj5KhASkONKcSMVtKRqxc7GgY4ZY2wglMmbdPf0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "envy5",
+        "email": "envyahai+5@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "envy5",
+            "email": "envyahai+5@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/--asuneaaaa_1.0.0_1714724813109_0.017148769848587042"
+    },
+    "_hasShrinkwrap": false
+}

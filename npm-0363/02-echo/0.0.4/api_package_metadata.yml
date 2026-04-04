@@ -1,0 +1,44 @@
+{
+    "name": "02-echo",
+    "version": "0.0.4",
+    "_id": "02-echo@0.0.4",
+    "maintainers": [
+        {
+            "name": "dorayo",
+            "email": "yomingyo@gmail.com"
+        }
+    ],
+    "bin": {
+        "02-echo": "./bin/02-echo"
+    },
+    "dist": {
+        "shasum": "4e01c3093a649deab64e63f5eca09d11da432b4e",
+        "tarball": "https://registry.npmjs.org/02-echo/-/02-echo-0.0.4.tgz",
+        "integrity": "sha512-W0y6CN3K5P7C+rRYvWOMdvH+QCdmg2rHvCo2uQDqW9QpltWZp/QdvgDNUKfOEAJx9dz0vBmD7UO2ndXjYZEqXA==",
+        "signatures": [
+            {
+                "sig": "MEYCIQD2slFqi3upGlD8dnDrwyO5PMnE95tlm5+Doj/fK8324gIhAMUhDvsAqUUDE2PT0Tea6dzTHa5yWD5UyKoM6IjySYY/",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ]
+    },
+    "main": "./lib/echo.js",
+    "_from": ".",
+    "_shasum": "4e01c3093a649deab64e63f5eca09d11da432b4e",
+    "scripts": {},
+    "_npmUser": {
+        "name": "dorayo",
+        "email": "yomingyo@gmail.com"
+    },
+    "_npmVersion": "2.15.5",
+    "description": "",
+    "_nodeVersion": "4.4.6",
+    "dependencies": {
+        "argv": "0.0.2"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/02-echo-0.0.4.tgz_1472105134081_0.5677751002367586",
+        "host": "packages-12-west.internal.npmjs.com"
+    },
+    "directories": {}
+}
