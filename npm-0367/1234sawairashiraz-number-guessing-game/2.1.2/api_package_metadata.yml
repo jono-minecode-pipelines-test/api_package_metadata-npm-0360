@@ -1,0 +1,54 @@
+{
+    "name": "1234sawairashiraz-number-guessing-game",
+    "version": "2.1.2",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1234sawairashiraz-number-guessing-game": "app.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.7"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "_id": "1234sawairashiraz-number-guessing-game@2.1.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-mL3YUiJT80OeWXsgMyW/GFcYHYFyDsiIfsMGgQuGi4j6qOAsoIvb+ni9u9nwdd/xOFHN3jLp6HZQKX+lB2kXsg==",
+        "shasum": "d401aaf036c94016afa7129c9909c5193718447a",
+        "tarball": "https://registry.npmjs.org/1234sawairashiraz-number-guessing-game/-/1234sawairashiraz-number-guessing-game-2.1.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14125,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCdyRYLfwTtHKIKmYYNhbFD7vOWRa/hwKem6/VBfyjknQIgOcUHyam7E3bWy81DT/CJIPEdPjJWDLoXnEL/jD1ymik="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sawairashiraz",
+        "email": "sawairashiraz43@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sawairashiraz",
+            "email": "sawairashiraz43@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1234sawairashiraz-number-guessing-game_2.1.2_1713558443898_0.34280529094243173"
+    },
+    "_hasShrinkwrap": false
+}
