@@ -1,0 +1,55 @@
+{
+    "name": "1a02-simple-calculater",
+    "version": "1.0.0",
+    "description": "A simple with typescript",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1a02-simple-calculater": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Ashir Ali Khan"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1a02-simple-calculater@1.0.0",
+    "_nodeVersion": "18.18.0",
+    "_npmVersion": "9.8.1",
+    "dist": {
+        "integrity": "sha512-trpeU78qwmRmPZ+9dSNVSuNIdQKNJNg6fiVetsso763VNKKPy2ThqIxNBK6kKlDjV69Wsniep53A7tCwqCr8pA==",
+        "shasum": "6dd40c84311282a262722bf37237db110df50ddc",
+        "tarball": "https://registry.npmjs.org/1a02-simple-calculater/-/1a02-simple-calculater-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14755,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAXgZLBSKglaHvsNzGTve6ieUPocju9arQi9+sSMGCo5AiAS5T33HM6kpqEfctbX8ucdRsjZif0PaZq68/SpKCIJSg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ashirak",
+        "email": "kaashir218@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ashirak",
+            "email": "kaashir218@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1a02-simple-calculater_1.0.0_1712575863306_0.7324103988419004"
+    },
+    "_hasShrinkwrap": false
+}

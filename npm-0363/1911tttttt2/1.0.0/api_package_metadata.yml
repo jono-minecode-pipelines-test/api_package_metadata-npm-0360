@@ -1,0 +1,45 @@
+{
+    "name": "1911tttttt2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1911tttttt2@1.0.0",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-TkelyzCQjFXJK0h+CSTjd+bt8JpR+TiodzeR6urep32Tq0ALBx5bn+Tj1exM+H6R3UnQ52qn6P652xRYceZUPQ==",
+        "shasum": "90776566a8f382c66576d5e3aad5224ae471423d",
+        "tarball": "https://registry.npmjs.org/1911tttttt2/-/1911tttttt2-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 550,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh4/6/CRA9TVsSAnZWagAATVsP/1wy5iy+Yu1Toyg3gtaN\nlry0SQsCtO/OivdNRQBMrCyJhKnlYK6Thnx+j0z0qiVskQl+m//arkKtwEb6\nyPBEsWmUICXPLk5jCiStR5y/9oQxlcTMi9WKyAz4GX+WP3jxcYEwVtKOznc9\n67g8ujFeYQRsTrk8tVYuvBC15s+qAywfpUDcj82g9Zdd9biflTJkMd9O0hvR\no3hO5A9jPkPl+4+W9XJ165Ash48A/9XOL8JM+L0Lxrw1He6unqvAN4YMXKbZ\nIZcCh05N3W8U4e8I6IEz6Jo6pU53ERoLBhLxqetnlkR6xjRreVYrjDhXY4bJ\nsGnii76Umdz1PCRmT/ZZMeCTCxhCt5pY/Wc+bMo/pqowUUarqAOjqQTWd4k0\njM9ZVFyjCIYAH1swunJ9wzjLm0ZjsFjeVCu/xOIafO9e/AyL51x2aHsfZJMb\nr4rvlYak0e6UHcf3aSrlDfsH5b/DKV9gRxzZaa05dAMUQ7X1FwpJVt6Y+wu/\n+di+80wYPLjJyINE2vAqZVWKkQmvhTcvRT3IgRlkeSVSBzPHCaCVKkVUpNAx\nI3Ya3qYYxrgZek8hBgPkasyEMvndiKRSFUXzofAF0KeORtyknow3MrmU947L\nXDVXuM9UqKtTNegt7/X8+kmaQY+KGSSCbMes8cmg84rktKat/VVU8I68h9Od\n+++f\r\n=SEuk\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCX7p/tos4RZUF0eFfByHtLrXGRmb/oi6nbl9rAIAMnXQIgFyx/cYmJ7fn+Ybg0MFhUG4fOa16EmZQW5BUCYC8GWSQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "1911bxiezhizheng",
+        "email": "2243273823@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "1911bxiezhizheng",
+            "email": "2243273823@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1911tttttt2_1.0.0_1642331839405_0.059888015075367784"
+    },
+    "_hasShrinkwrap": false
+}
