@@ -1,0 +1,49 @@
+{
+    "name": "12parsecs-ts-utilities",
+    "version": "1.0.2",
+    "description": "Utilities for 12Parsecs in TypeScript",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "author": {
+        "name": "Connor Lund"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^3.6.3"
+    },
+    "dependencies": {
+        "@types/qs": "^6.5.3",
+        "qs": "^6.9.0"
+    },
+    "_id": "12parsecs-ts-utilities@1.0.2",
+    "dist": {
+        "shasum": "3dc532bb8b2bdcf19ec69ec3187c5e00e0ebaba0",
+        "integrity": "sha512-CPhPX083HA/IDqfn0Q8K34pwjxIJqhnZfOQRqI8eTplAK3sX6IrFLkR+ELS8uo0kdoNkiF4ggsIlqkhbZMUTMg==",
+        "tarball": "https://registry.npmjs.org/12parsecs-ts-utilities/-/12parsecs-ts-utilities-1.0.2.tgz",
+        "fileCount": 14,
+        "unpackedSize": 7689,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdk6IeCRA9TVsSAnZWagAAq9IP+wdd/nur9zlCk/PwjCaQ\nT0Pd28w5EIQwCt/niEoOr0RpHK0YB0Oshx3SBiBN1aht/KTdAhLk1lXHAhLJ\nkndC4lMi02/RvEUQiQu1k/rfMizAd1pO4jgNf8Pn8UCVY9BQBMNlowTz7mhN\nbPgv1wu536OupMdPp034JAfzt6zxVUrGlrTWLUVy3ZKdOb6OaWHmml+Vz70m\nVfvD+f/51AbVFeuUoO8xv5GvRojAmLc1ccq/6+wJEqZWVlJ98AmmeQldxrt2\np5v6f+36hLbdXdUetlqnZEGrDEhcrvWGS5ZqojTaAx8B5gSKpUT9PZzepxKZ\nyOUImGKMp79E4ESKqOnEPhRntaag8xyJDyvTmGRHE5E1avLXlRRqutmUtows\nHAJmBzOSDpYwaGmKdVm48FMsvoutOCvetXAQYKWDxge8fraAth/TRaqpZpTB\n/blNaGM1Ed4a259/WMGk8GGF30rHNEPLDBKOzc0JkRVd4Mw8B4H5PJGmW70M\nc+jGIjVTHjgrxdhizepfQCfRjwC6kan22Klde/u5qj3IrSglOP+Hw9wCfgyX\nVmX4XtcIlVTERVx3X0d1y8NbzER8pln77B3K1Wie9e8CCkNCqiaYM30MlqDg\nrQBIWemM6qCOVw3JRrh3Pr+PmHrIdJlkxxYEYaPz0TU0uL5818Jx8Q0okYZu\nZVVw\r\n=wghR\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDkC9BpftiDS2bc8oIPZKIUJ6QlpFmXD01cSSJQjRVutAIgSXfn9Up3DKCepYz3EBgP0Y4niQNH29YG8UHQ0+JMTLk="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "connor.lund",
+            "email": "connor.lund@12parsecs.io"
+        }
+    ],
+    "_npmUser": {
+        "name": "connor.lund",
+        "email": "connor.lund@12parsecs.io"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12parsecs-ts-utilities_1.0.2_1569956382326_0.7462291601276245"
+    },
+    "_hasShrinkwrap": false
+}
