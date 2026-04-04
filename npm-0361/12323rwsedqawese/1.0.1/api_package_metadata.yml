@@ -1,0 +1,47 @@
+{
+    "name": "12323rwsedqawese",
+    "version": "1.0.1",
+    "description": "```javascript",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "dirtojson"
+    ],
+    "author": "",
+    "license": "ISC",
+    "_id": "12323rwsedqawese@1.0.1",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "7.7.4",
+    "dist": {
+        "integrity": "sha512-npC6DIMVw8zwWHSKV7N7HwxXzpZ2wL0/fTyV6PuPiFxlCclVac6eFZh/nEn0ute8l88UZH1/Qva+/F46DLTjKQ==",
+        "shasum": "c2e2a533e165572ddaf568cc1434edd415f29a36",
+        "tarball": "https://registry.npmjs.org/12323rwsedqawese/-/12323rwsedqawese-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 2390,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgreKzCRA9TVsSAnZWagAA4d4P/3Lw8N+2dNMgzX93s4wY\nXXE3zRTqkaklkWiFm3ocNywwbazubViabEzQ6KSZoJuIhDRR8CK2+ZJWJseS\nYGYokwf2IeI8qC1AhYeHuNxV0igkyJk2DOAXudM782H82lyON/JIEqefC2rl\nFqlWJH7/3GklNfgWRvyeCheomCNGNodRKVh+CNV3n6B6ec7xe8vcVPYzOV2z\n4gKDs0bQoZ5HQ8FHyKl9MDtTLOBdS5PT85cSipAAuqnTL8CJDtejhVIV9Pr4\niaLH46wKRiXSPM/vMOVOun67iOQ2yo+SUkFDaGuS/JYCI9yBAibKwtqJcSBW\nb1KHxfsp04R7xdUkpJ4aE6R/MOrlsS5cMkSOFrkJLnOnc/xbLMwwuc6pAHVa\nQZrxhAfN/dmipo03AfKJTOw88Ny0rXDhwpnecmqcgnrJsauEXHxwPZiO7U5i\nD0iwQdAvQQE90Vum8Nb90bbGUMZlyJghY9XWxxFaM/Jeg96IJRQyzP3dLzCV\n7WOy/NBTnxX8wayYP/pZXub4T5bcWAyz7kojrfNxXNwOKCx2icEuXMOq/cKa\niY40dOyVUbxpvtedAaqNpDcANjrXErKx/Q1LYGIGikI1AIfvDmhDrG8k5iYt\nHAs7ccfq0k3qkvyRbJBrT5uIC78H0GOOj4yW/MrnQ8XZKlWUT7fVbDiOPAPT\nLkHE\r\n=On0R\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBY2ldwW4T+H1kdu83rlRrufk3Hl9hvVmi4GNeUrVcR3AiEA/7WE5ddS95HMRcV3Wxx28tTpb2aLZL9dBP8mkIzSecw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "qwe896673315",
+        "email": "m15284308939@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "qwe896673315",
+            "email": "m15284308939@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12323rwsedqawese_1.0.1_1622008499343_0.10375928004401924"
+    },
+    "_hasShrinkwrap": false
+}

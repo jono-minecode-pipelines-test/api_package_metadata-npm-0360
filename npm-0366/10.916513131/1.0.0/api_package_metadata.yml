@@ -1,0 +1,39 @@
+{
+    "name": "10.916513131",
+    "version": "1.0.0",
+    "main": "main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "mainshangyong -1.0.0",
+    "_id": "10.916513131@1.0.0",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "8.6.0",
+    "_npmUser": {
+        "name": "shangyong4186",
+        "email": "906957063@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-h0/fTWSjEvrsy0iSIcr3JQsansbr+sUocr3CCj6zmFNoeJMFfnXp3RtS2MApPd3zBRkmYdQ7+RVdhF6wieWewA==",
+        "shasum": "83a58e92714c010cb895a260ecd00f8deb73f6ef",
+        "tarball": "https://registry.npmjs.org/10.916513131/-/10.916513131-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHZoczKGutryVtWNgnPRxB6IUWamcIv4S5/vJMfK6FteAiEAgM6ke/AuwXFJJn4qK2jQ/RaY+vnmPYdIEgYv061l9lw="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "shangyong4186",
+            "email": "906957063@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.916513131-1.0.0.tgz_1507515549624_0.3227197334636003"
+    }
+}

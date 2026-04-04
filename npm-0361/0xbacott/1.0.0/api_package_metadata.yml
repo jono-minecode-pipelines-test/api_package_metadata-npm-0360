@@ -1,0 +1,47 @@
+{
+    "name": "0xbacott",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "sondonkapp": "^1.1.4"
+    },
+    "_id": "0xbacott@1.0.0",
+    "gitHead": "d54bc09658714766b008873c8197c1e63c723447",
+    "_nodeVersion": "20.13.1",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-0Fn4mPA8cTlbEyw83nRNaUkuKAjcsJQtQOWX/ZM1nrnWYvX1LRG30t5u6sqOZehP9j8pt0sMvE6COcgz47b2Zg==",
+        "shasum": "873a329a3f0e2844ade6b92980c2e3e6dea13d4a",
+        "tarball": "https://registry.npmjs.org/0xbacott/-/0xbacott-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 274,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCVxLq/vr+CTkFWBFZgOJlEINkVWI4noPiVH98LRyOXEAIhAJIm2JowUwet2mhP1vzK4aRvhPt0LSA1T83YWLvqTAlU"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fendom",
+        "email": "fuad.cyber4ct@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fendom",
+            "email": "fuad.cyber4ct@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xbacott_1.0.0_1716537670941_0.042754963092759724"
+    },
+    "_hasShrinkwrap": false
+}

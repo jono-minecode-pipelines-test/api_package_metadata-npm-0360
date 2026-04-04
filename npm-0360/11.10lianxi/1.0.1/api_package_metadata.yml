@@ -1,0 +1,44 @@
+{
+    "name": "11.10lianxi",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "11.10lianxi@1.0.1",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-Px8VI/83tvJh513G7mGA81hzGH7Jt/4uTpax6y/FyvXRekD0Fmrhw5DF89h8WBRMfyW9gngeObmL95d0iz20IQ==",
+        "shasum": "21bc3240cad58dc3cdd5d52e1f1bddde9b9beabb",
+        "tarball": "https://registry.npmjs.org/11.10lianxi/-/11.10lianxi-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1059,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDbRCKT/zv0DaVKTGwAFpuKO77yP/uIpehxx1JKnD5I2gIgCambZbrHONhcPoE07xGJXl01QPxqT85qZ+dFJWgxh5o="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjbPilACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmplTQ//VMnBLVu3tVftYDdN2ShwY0KeMHlNqM/loZeJIXMAxXqLj1+9\r\nNHD01qA17RoTwU50Xb32VmZZRtsshUet7d3zJi0Lam6xshxviZxYbk2DhrUn\r\ntsHB6RF454YSXiu004WD/rvzLgutxdZMDFFHFSsIcZwdCHcGsTlw8rN6/xlf\r\nQRo5o3oCfRnJlbVh/k4RFJB615kNFknUsIIDeRu7l/AM6ZJwY/1g6bXOPoha\r\njjZ8taePGCIj7EbDLgCBqXXTMCRBWGwuppbkGrZg7LmKfJw7NgAVBXp3Ymxc\r\nTeX9zTLiJa0NsVeM1at8s8rW9/CcJwdgadW5OBkf3RP3f2S6Ea6V6if3926E\r\nApLDQ+oT+zJoVQT8n2HSedZUJe8XBBldYvoqt5djXOLoZHilYSM/Mgxfu/uA\r\nguEcn9AgTF7LYCffW/dvvNtzbijsUJsdDX4N3XSwbMxsCMftJ/ucQZSgpXqS\r\nM3097E8CYL2tDql8VvReSoUqlFp/RXyVe6xWs9qjJn0gDNg6tXPIHgsmrskB\r\n8AOofLgp49liiyqaJ8maM6hh67/G7oL3vOU2zZE+URCI0Sfd0XvJq7gCcMJE\r\npkXaQihm5TwdXLW0+Ebh7dz3Ysp3UOzNuKDGT/iReGTHXnsZKlh5GEV4y8+p\r\nyo+KgSf32CWmz1BsOZWB45sOmlcWy0Nwxrw=\r\n=CDBq\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "longchao",
+        "email": "1872119302@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "longchao",
+            "email": "1872119302@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.10lianxi_1.0.1_1668085925734_0.6198525775464878"
+    },
+    "_hasShrinkwrap": false
+}

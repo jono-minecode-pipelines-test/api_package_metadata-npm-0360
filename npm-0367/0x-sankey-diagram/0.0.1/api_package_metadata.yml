@@ -1,0 +1,76 @@
+{
+    "name": "0x-sankey-diagram",
+    "version": "0.0.1",
+    "license": "MIT",
+    "_id": "0x-sankey-diagram@0.0.1",
+    "maintainers": [
+        {
+            "name": "fbars",
+            "email": "fannie@0xproject.com"
+        }
+    ],
+    "dist": {
+        "shasum": "e32e85c5868b5b68e2ce4252eea71abee1f18a3b",
+        "tarball": "https://registry.npmjs.org/0x-sankey-diagram/-/0x-sankey-diagram-0.0.1.tgz",
+        "fileCount": 86,
+        "integrity": "sha512-xcIhDR2DoIkTnsYKJbVi3VNPuSAl5VBMp+vxsyDAbmNGCrrqRROloEAQnCrIyAJhgb+AV4+XvCx/c8XPZKafXQ==",
+        "signatures": [
+            {
+                "sig": "MEYCIQD099TpXuMoaneoWg9Wlrm6EbgqD15F5/DVuELXJhv18QIhAIWHA3v8gchV+T+ZbeQigaS1Oqow8woXXn7PsNB6/tMI",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 3144493
+    },
+    "main": "dist/index.umd.js",
+    "type": "module",
+    "types": "dist/index.d.ts",
+    "module": "dist/index.es.js",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.es.js",
+            "require": "./dist/index.umd.js"
+        }
+    },
+    "gitHead": "f572ca44d2071beb285f4c13a3960354a13c9edd",
+    "scripts": {
+        "dev": "vite",
+        "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+        "build": "tsc && vite build",
+        "preview": "vite preview"
+    },
+    "_npmUser": {
+        "name": "fbars",
+        "email": "fannie@0xproject.com"
+    },
+    "_npmVersion": "9.6.7",
+    "description": "",
+    "directories": {},
+    "_nodeVersion": "18.17.0",
+    "dependencies": {
+        "react": "^18.2.0",
+        "d3-sankey": "^0.12.3",
+        "react-dom": "^18.2.0",
+        "d3-selection": "^3.0.0",
+        "@vitejs/plugin-react": "^4.3.1"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "vite": "^4.0.0",
+        "typescript": "^4.9.3",
+        "@types/react": "^18.0.26",
+        "vite-plugin-dts": "^1.7.1",
+        "@types/d3-sankey": "^0.12.4",
+        "@types/react-dom": "^18.0.9",
+        "@types/d3-selection": "^3.0.10",
+        "@vitejs/plugin-react-swc": "^3.0.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0x-sankey-diagram_0.0.1_1720516792848_0.4485741149483473",
+        "host": "s3://npm-registry-packages"
+    }
+}
